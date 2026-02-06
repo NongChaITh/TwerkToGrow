@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="${mod_license}"
+issueTrackerURL="https://github.com/devdroggy/twerkgrow/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+updateJSONURL="http://myurl.me/"
+displayURL="http://myurl.me/"
+logoFile="logo.png"
+credits="Thanks to DevDroggy for making this mod."
+authors="${mod_authors}"
+
+# คำอธิบายฉบับเต็ม (แสดงในหน้ารายละเอียด Mod)
+description='''
+Tired of waiting for crops to grow? Just Twerk!
+This mod allows you to accelerate crop growth by spamming the Shift (Sneak) key.
+
+Quality of Life Features:
+- **Smart Growth:** Only affects crops! Grass, flowers, and weeds are ignored by default (Configurable via Blacklist).
+- **Instant Fruit Logic:** Unlike other mods, this mod forces Pumpkins and Melons to spawn immediately once the stem reaches max age. No more waiting for random ticks!
+- **Farmland Protection:** Prevents Pumpkins and Melons from turning your precious Farmland back into Dirt when they spawn. (Logic applies only if the soil was already Farmland).
+- **Mod Support:** Works with most modded crops automatically. You can also add specific blocks to the Whitelist in the config.
+- **Configurable:** Adjust growth radius, chance, particles, and more.
+'''
+
+[[dependencies.twerkgrow]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.twerkgrow]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
